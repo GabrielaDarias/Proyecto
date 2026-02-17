@@ -122,8 +122,6 @@
     margin-top: 80px;
     margin-bottom: 0px;
     text-align: center;
-  
-
 }
 
 .principal2{
@@ -131,7 +129,6 @@
     top: 47px;
     height: 250px;
     background-color: transparent;
-
 }
 .span{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -148,14 +145,12 @@
     width: 208px;
     margin: auto;
     margin-bottom: 32px;
-
-
 }
+
 .rojo{
     background: linear-gradient(90deg, #ff2a2a,#FF375E);
     -webkit-background-clip: text; 
     -webkit-text-fill-color: transparent;
-
 }
 .texto{
     background-color: transparent;
@@ -184,15 +179,11 @@ h1{
     margin-top: 20px;
 }
 
-
-
-
 .medio{
     height: 474px;
     width: 100%;
     padding: 80px 24px;
     display: flex;
-    
 }
 
 .contenido {
@@ -292,12 +283,9 @@ h2{
     #0d0d0d 50%,          
     #210a0a     
   );
-  
-    transform: translateY(-13px);
-    
+
+    transform: translateY(-13px);    
 }
-
-
 
 h4{
     background: transparent;
@@ -306,7 +294,6 @@ h4{
     font-size: 22px;
     letter-spacing: 1px;
     float: left;
-    
     display: block;
     clear: left;
 }
@@ -344,7 +331,6 @@ h4{
     #000 25%,          
     #000 80%,
     #100018 100%
-
   );
     border-bottom: 1px solid rgba(255, 255, 255, 0.089);
     border-top: 1px solid rgba(255, 255, 255, 0.089);
@@ -483,7 +469,6 @@ margin-top: 38px;
     font-size: 12px;
     margin-top: 25px;
     font-weight: 600;
-
 }
 
 
@@ -494,7 +479,6 @@ margin-top: 38px;
     .nueva{
         height: 1050px;
     }
-   
 }
 
 @media(max-width:950px){
@@ -523,13 +507,58 @@ margin-top: 38px;
     width: 55%;
     z-index: 900;
   }
+
 .esconder:hover .overlay{
     display: block;
-   /* position: fixed;
-    z-index: 700;*/
+}
+
+
+.no2{
+    font-size: 35px;
+    float: left;
+    display: block;
+    margin: 35px 40px 0px 40px;
+    background: transparent;
+}
+
+#otro2{
+    position: fixed;
+    bottom: 50px;
+    left: 68%; 
+    transform: translateX(-50%);
+    width: 39%;
+    height: 80px;
+    background-color: var(--wuara-red);
+    border-radius: 8px;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+   ;
+}
+#boton2{
+     position: fixed;
+    bottom: 160px;
+    left: 68%; 
+    transform: translateX(-50%);
+    width: 39%;
+    height: 80px;
+    background-color:#161618;
+    border-radius: 8px;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+
+}
+
+.fa-globe{
+    text-align: center;
+    background: transparent;
+}
+   
 }
     
-}
 
 @media(max-width: 945px){
      .nueva{
